@@ -1,0 +1,41 @@
+.App {
+  text-align: center;
+}
+
+/*.active {*/
+/*  color: rebeccapurple;*/
+/*  text-decoration: none;*/
+/*}*/
+
+.activeLink {
+  color: rebeccapurple;
+  text-decoration: none;
+}
+
+a {
+  color: lightcoral;
+  font-size: 20px;
+}
+
+nav {
+  background-color: darkolivegreen;
+  padding: 5px;
+}
+
+nav a {
+  margin: 15px;
+}
+
+h1  {
+  font-size: 90px;
+  margin-top: 20px;
+}
+
+button {
+  padding: 15px;
+  font-size: 30px;
+  border-radius: 5px;
+  margin: 20px;
+  border: 0;
+  cursor: pointer;
+}

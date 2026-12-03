@@ -1,0 +1,12 @@
+.App {
+  text-align: center;
+  max-width: 560px;
+  margin: 0 auto;
+  padding: 48px 16px;
+}
+
+.App h1 {
+  margin-bottom: 24px;
+  font-size: 2.25rem;
+  font-weight: 600;
+}

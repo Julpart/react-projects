@@ -1,0 +1,31 @@
+:root {
+  --color-bg: #112d49;
+  --color-surface: #18395a;
+  --color-border: #4f7aa3;
+  --color-text: aliceblue;
+  --color-muted: #9db4cc;
+  --color-accent: #f4b860;
+  --color-accent-hover: #f8cb85;
+  --color-success: #6fd08c;
+  --color-danger: #ff8a80;
+  --color-card: #f0f6fc;
+  --color-card-text: #0b2239;
+  --color-card-muted: #4d6177;
+  --color-card-accent: #a35a00;
+  --color-card-success: #1e7d3a;
+  --color-card-danger: #c62828;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', 'Roboto', 'Oxygen',
+  'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+  sans-serif;
+  color: var(--color-text);
+  background-color: var(--color-bg);
+}

@@ -1,0 +1,104 @@
+.todo {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 0 16px;
+  border: 2px solid var(--color-card);
+  border-radius: 10px;
+  color: var(--color-card-text);
+  background-color: var(--color-card);
+  transition: box-shadow 0.15s;
+}
+
+.todo:hover {
+  box-shadow: 0 0 0 3px var(--color-accent);
+}
+
+.icon {
+  flex-shrink: 0;
+  width: 22px;
+  height: 22px;
+  margin-top: 13px;
+  color: var(--color-card-accent);
+}
+
+.deleteIcon,
+.checkIcon {
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  margin-top: 10px;
+  padding: 5px;
+  border: 2px solid var(--color-card-muted);
+  border-radius: 50%;
+  cursor: pointer;
+  transition: color 0.15s, background-color 0.15s, border-color 0.15s;
+}
+
+.deleteIcon {
+  padding: 3px;
+  color: var(--color-card-muted);
+}
+
+.deleteIcon:hover {
+  border-color: var(--color-card-danger);
+  color: var(--color-card-danger);
+}
+
+.checkIcon {
+  color: transparent;
+}
+
+.checkIcon:hover {
+  border-color: var(--color-card-success);
+  color: var(--color-card-success);
+}
+
+.text {
+  flex: 1;
+  min-width: 0;
+  min-height: 48px;
+  padding: 12px 0;
+  font-size: 1.125rem;
+  font-weight: 600;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+.completedTodo {
+  border: 2px dashed var(--color-border);
+  color: var(--color-muted);
+  background-color: transparent;
+}
+
+.completedTodo .text {
+  font-weight: 400;
+  text-decoration: line-through;
+  text-decoration-thickness: 2px;
+}
+
+.completedTodo .icon {
+  color: var(--color-muted);
+}
+
+.completedTodo .deleteIcon {
+  border-color: var(--color-muted);
+  color: var(--color-muted);
+}
+
+.completedTodo .deleteIcon:hover {
+  border-color: var(--color-danger);
+  color: var(--color-danger);
+}
+
+.completedTodo .checkIcon {
+  border-color: var(--color-success);
+  color: var(--color-bg);
+  background-color: var(--color-success);
+}
+
+.completedTodo .checkIcon:hover {
+  border-color: var(--color-muted);
+  color: var(--color-bg);
+  background-color: var(--color-muted);
+}

@@ -1,0 +1,33 @@
+:root {
+  --color-bg: #0a0c10;
+  --color-surface: #10141b;
+  --color-titlebar: #0d1117;
+  --color-border: #1f2630;
+  --color-text: #e6edf3;
+  --color-muted: #7d8590;
+  --color-accent: #3fb950;
+  --color-accent-hover: #56d364;
+  --color-danger: #f85149;
+  --color-card: #161b22;
+  --color-card-text: #e6edf3;
+  --color-card-accent: #7ee787;
+  --color-star: #e3b341;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: ui-monospace, 'SF Mono', 'Cascadia Code', 'JetBrains Mono',
+    Menlo, Consolas, 'Liberation Mono', monospace;
+  color: var(--color-text);
+  background-color: var(--color-bg);
+}
+
+::selection {
+  color: var(--color-bg);
+  background-color: var(--color-accent);
+}

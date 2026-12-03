@@ -1,0 +1,23 @@
+:root {
+  --color-bg: #112d49;
+  --color-surface: #18395a;
+  --color-border: #2f5579;
+  --color-text: aliceblue;
+  --color-muted: #9db4cc;
+  --color-accent: #f4b860;
+  --color-accent-hover: #f8cb85;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', 'Roboto', 'Oxygen',
+  'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+  sans-serif;
+  color: var(--color-text);
+  background-color: var(--color-bg);
+}

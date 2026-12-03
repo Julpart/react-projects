@@ -1,0 +1,108 @@
+.book-list ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 20px 16px;
+}
+
+.book-list li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 14px;
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  font-size: 0.9375rem;
+  color: var(--color-card-text);
+  background-color: var(--color-card);
+}
+
+.book-info {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.source-icon {
+  display: inline-flex;
+  align-items: center;
+  margin-left: 6px;
+  vertical-align: -2px;
+  color: var(--color-muted);
+}
+
+.source-icon svg {
+  width: 13px;
+  height: 13px;
+}
+
+.highlight {
+  border-radius: 3px;
+  background-color: rgba(227, 179, 65, 0.3);
+}
+
+.book-actions {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.star-icon {
+  flex-shrink: 0;
+  width: 18px;
+  height: 18px;
+  color: var(--color-muted);
+  cursor: pointer;
+  transition: color 0.15s;
+}
+
+.star-icon:hover,
+.star-icon--filled {
+  color: var(--color-star);
+}
+
+.delete-button {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  color: var(--color-muted);
+  background-color: transparent;
+  cursor: pointer;
+  transition: color 0.15s, border-color 0.15s;
+}
+
+.delete-button svg {
+  width: 14px;
+  height: 14px;
+}
+
+.delete-button:hover {
+  border-color: var(--color-danger);
+  color: var(--color-danger);
+}
+
+.delete-button:focus-visible {
+  outline: 2px solid var(--color-text);
+  outline-offset: 2px;
+}
+
+.book-list li strong {
+  color: var(--color-card-accent);
+}
+
+.book-list p {
+  margin: 20px 16px;
+  padding: 24px 16px;
+  border: 1px dashed var(--color-border);
+  border-radius: 6px;
+  text-align: center;
+  font-size: 0.875rem;
+  color: var(--color-muted);
+}

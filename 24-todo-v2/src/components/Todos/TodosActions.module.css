@@ -1,0 +1,12 @@
+.todosActionsContainer {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.todosActionsContainer svg {
+  display: block;
+  width: 22px;
+  height: 22px;
+}
